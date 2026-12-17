@@ -1,8 +1,8 @@
 {
- "version": 6,
+ "version": 7,
  "fecha": "2026-12-17",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v6: v6: correcciones de la revisión independiente (paradas en otro nodo, Fuerte Baquedano, centro poblado, Iquique, tarifa por bus, hora de reloj, pares imposibles, operadores con dos rótulos, clases, comunas dudosas por buses distintos, cobertura del sábado)",
+ "cambio": "v7: v7: segunda vuelta de revisión (ventas espejo de FlixBus del sábado, destinos en 4 y 8 h, topes de tarifa y velocidad desde 5 km, clase Otra, Atacama no es cama, Cikbus, nota de la RM sin terminal)",
  "controles": {
   "corte": "2026-12",
   "buses": {
@@ -21,21 +21,21 @@
    ],
    "D": []
   },
-  "tramos_con_buses": 2867,
-  "tramos_trazados": 2375,
+  "tramos_con_buses": 2857,
+  "tramos_trazados": 2374,
   "pasos_trazados_pct": {
    "L": 97.7,
-   "S": 91.6,
+   "S": 93.2,
    "D": 0.0
   },
   "km_red_con_buses": 15657.1,
   "cadenas": 4672,
   "puntos_cadena": 20074,
   "paradas": 518,
-  "operadores": 125
+  "operadores": 124
  },
  "sha256_index_html": {
-  "local": "5d889ef25d31f1d661b477caf2fc32abefab2e4fd973e0de9e0005a1e56bca58",
-  "lf_normalizado": "8a3aef5994b7b2512fb7300dd7d913bd6fc2ccd752314654c6dbee2ee4ca9e23"
+  "local": "973f40235ebd0ebef628f25b3e359032f8a69898fc336d1e96b7f78cc301c715",
+  "lf_normalizado": "5e339c6acdf5f2685ed9ec0fc923e1197a1606d28d6839d009f348747525c4f2"
  }
 }
