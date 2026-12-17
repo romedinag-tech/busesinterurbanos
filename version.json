@@ -1,8 +1,8 @@
 {
- "version": 3,
+ "version": 4,
  "fecha": "2026-12-17",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v3: cuatro secciones: Flujos de buses, Accesibilidad por comuna, Análisis (población alcanzable en el día, coropleta nacional) y Comparador de líneas ($/km por clase y distancia)",
+ "cambio": "v4: buses en movimiento con reloj en Flujos; ranking de 20 ciudades por cobertura en Accesibilidad",
  "controles": {
   "corte": "2026-12",
   "buses": {
@@ -35,7 +35,7 @@
   "operadores": 132
  },
  "sha256_index_html": {
-  "local": "85d52d10c974e87445a8ec97a906cd7be0d0200f1579231b1daeec070588a9fa",
-  "lf_normalizado": "4b99d3129db38f87c71c3907c2788f9d6393fae21e9bf8b4cdd9fbc200f7dd46"
+  "local": "536dc02c55fff7529c68bcfe13862ac4ab25c91e22f7294051e012f5ddd71e47",
+  "lf_normalizado": "e014486ac2bac9d0721085e6eb75eeda5e702adad84ce2393116706cb8b5d1cd"
  }
 }
