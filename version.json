@@ -1,8 +1,8 @@
 {
- "version": 9,
+ "version": 10,
  "fecha": "2026-12-17",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v9: Padre Hurtado se suma al Gran Santiago (35 comunas), decisión de Rodrigo",
+ "cambio": "v10: Dónde invertir: ranking por ciudad de origen con sus cinco destinos; áreas metropolitanas en su centro de población",
  "controles": {
   "corte": "2026-12",
   "buses": {
@@ -35,7 +35,7 @@
   "operadores": 124
  },
  "sha256_index_html": {
-  "local": "c3071ab3500868451172be96520f777bda442700784f0e1fbc5ea908983fae18",
-  "lf_normalizado": "85211c46d8eab98c23ea9b8ed8f7425b620b63b5cbc32e28b8734651546ff079"
+  "local": "b9d4332b896e8104984ef4eca12d66c81c505814f7e52e1a05fafa0409361d00",
+  "lf_normalizado": "c56db1c6d30232074bb0e8215ddc50aebf1b9cea67d091a135d4e421efd87828"
  }
 }
