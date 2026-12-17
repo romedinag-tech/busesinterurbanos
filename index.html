@@ -683,7 +683,8 @@ document.getElementById('foot').innerHTML='<p class="note"><b>Qué se mide.</b> 
  +'<p class="note"><b>Paradas.</b> '+fmt(P.length)+' terminales y paradas. Las que no están ubicadas toman la coordenada de su localidad, y lo dice su ficha. El perfil horario de un tramo usa la hora de salida de la parada anterior.</p>'
  +'<p class="note"><b>Cobertura.</b> Sólo aparece quien vende en línea. Las líneas sin venta en línea o con el sitio cerrado a la lectura automática no están. Uso interno: los datos capturados no se divulgan.</p>';
 
-ponEscala(); pintaFondo(); setBase(); fillOps(); calcVal(); map.setView([-35.6,-71.6],6);      // de Valparaíso a Temuco: donde está casi toda la red; «Volver a Chile» muestra el país entero setFlowMode('cintas'); renderPanel();
+ponEscala(); pintaFondo(); setBase(); fillOps(); calcVal(); // de Valparaíso a Temuco: donde está casi toda la red; «Volver a Chile» muestra el país entero
+map.setView([-35.6,-71.6],6); setFlowMode('cintas'); renderPanel();
 window.__listo=true;
 </script>
 </body></html>

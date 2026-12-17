@@ -1,8 +1,8 @@
 {
- "version": 1,
+ "version": 2,
  "fecha": "2026-12-17",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v1: primera publicación: laboral 15–17-12 y sábado 19-12-2026",
+ "cambio": "v2: el panel derecho se dibuja al abrir (un comentario se tragaba la llamada)",
  "controles": {
   "corte": "2026-12",
   "buses": {
@@ -35,7 +35,7 @@
   "operadores": 132
  },
  "sha256_index_html": {
-  "local": "ed25aec01df611b579bee8537e54f1c86cc30693aac42e2abd8c309b44e50553",
-  "lf_normalizado": "02eee90470584d262836f0635e8cc0d89a35433d9aed93bec93d0012309b03a3"
+  "local": "227fc05755f5925e6215b88264be5766d922d09110979b9f977515372c7c7495",
+  "lf_normalizado": "8b9b326207cc4ee29584b3255cf27585df577935ace653636311e5e4da4e560b"
  }
 }
