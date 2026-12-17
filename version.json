@@ -1,14 +1,14 @@
 {
- "version": 10,
+ "version": 11,
  "fecha": "2026-12-17",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v10: Dónde invertir: ranking por ciudad de origen con sus cinco destinos; áreas metropolitanas en su centro de población",
+ "cambio": "v11: Domingo 20-12-2026 completo (Kupos, FlixBus y las demás redes) y FlixBus del sábado corregido en Valparaíso–Santiago",
  "controles": {
   "corte": "2026-12",
   "buses": {
    "L": 6342,
-   "S": 5112,
-   "D": 0
+   "S": 5113,
+   "D": 5349
   },
   "fechas": {
    "L": [
@@ -19,23 +19,25 @@
    "S": [
     "2026-12-19"
    ],
-   "D": []
+   "D": [
+    "2026-12-20"
+   ]
   },
-  "tramos_con_buses": 2857,
-  "tramos_trazados": 2374,
+  "tramos_con_buses": 3161,
+  "tramos_trazados": 2375,
   "pasos_trazados_pct": {
    "L": 97.7,
    "S": 93.2,
-   "D": 0.0
+   "D": 91.9
   },
   "km_red_con_buses": 15657.1,
   "cadenas": 4672,
   "puntos_cadena": 20074,
-  "paradas": 518,
-  "operadores": 124
+  "paradas": 521,
+  "operadores": 126
  },
  "sha256_index_html": {
-  "local": "b9d4332b896e8104984ef4eca12d66c81c505814f7e52e1a05fafa0409361d00",
-  "lf_normalizado": "c56db1c6d30232074bb0e8215ddc50aebf1b9cea67d091a135d4e421efd87828"
+  "local": "30df0c8d26102f8a351854fd9f9ad6a704f363185ca75058276cfb5e8e7ee70d",
+  "lf_normalizado": "35cfb7a8df1bf837896a9428d04d31fa049d589df84ee26af7e1a68b48ec4e41"
  }
 }
