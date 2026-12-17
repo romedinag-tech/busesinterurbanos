@@ -1,8 +1,8 @@
 {
- "version": 7,
+ "version": 8,
  "fecha": "2026-12-17",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v7: v7: segunda vuelta de revisión (ventas espejo de FlixBus del sábado, destinos en 4 y 8 h, topes de tarifa y velocidad desde 5 km, clase Otra, Atacama no es cama, Cikbus, nota de la RM sin terminal)",
+ "cambio": "v8: Nueva sección «Dónde invertir»: oferta esperada por modelo gravitacional, pares subatendidos y pares sin bus directo",
  "controles": {
   "corte": "2026-12",
   "buses": {
@@ -35,7 +35,7 @@
   "operadores": 124
  },
  "sha256_index_html": {
-  "local": "973f40235ebd0ebef628f25b3e359032f8a69898fc336d1e96b7f78cc301c715",
-  "lf_normalizado": "5e339c6acdf5f2685ed9ec0fc923e1197a1606d28d6839d009f348747525c4f2"
+  "local": "798c853043bab30c640cfbb88cce2da4cb39de05e0ea517653a8517eac2eba25",
+  "lf_normalizado": "a58eff307d0a87a3622c1e401dd981ecdc173d12a1f90e577c51f97e023ccc6e"
  }
 }
