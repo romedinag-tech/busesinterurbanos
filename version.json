@@ -1,8 +1,8 @@
 {
- "version": 4,
+ "version": 5,
  "fecha": "2026-12-17",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v4: buses en movimiento con reloj en Flujos; ranking de 20 ciudades por cobertura en Accesibilidad",
+ "cambio": "v5: comunas con posible parada no vendida en línea (borde naranjo punteado, lista en Análisis)",
  "controles": {
   "corte": "2026-12",
   "buses": {
@@ -35,7 +35,7 @@
   "operadores": 132
  },
  "sha256_index_html": {
-  "local": "536dc02c55fff7529c68bcfe13862ac4ab25c91e22f7294051e012f5ddd71e47",
-  "lf_normalizado": "e014486ac2bac9d0721085e6eb75eeda5e702adad84ce2393116706cb8b5d1cd"
+  "local": "04fb5755634db4d7cb9cbd70a6c080ff92d048ecad0f13866d1013a01513f924",
+  "lf_normalizado": "3ccf26f0e92e6ea544529f82df478f0c99126392f044aeb004d4b114b63f666d"
  }
 }
