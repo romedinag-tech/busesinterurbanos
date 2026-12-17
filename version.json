@@ -1,8 +1,8 @@
 {
- "version": 5,
+ "version": 6,
  "fecha": "2026-12-17",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v5: comunas con posible parada no vendida en línea (borde naranjo punteado, lista en Análisis)",
+ "cambio": "v6: v6: correcciones de la revisión independiente (paradas en otro nodo, Fuerte Baquedano, centro poblado, Iquique, tarifa por bus, hora de reloj, pares imposibles, operadores con dos rótulos, clases, comunas dudosas por buses distintos, cobertura del sábado)",
  "controles": {
   "corte": "2026-12",
   "buses": {
@@ -21,21 +21,21 @@
    ],
    "D": []
   },
-  "tramos_con_buses": 2871,
-  "tramos_trazados": 2388,
+  "tramos_con_buses": 2867,
+  "tramos_trazados": 2375,
   "pasos_trazados_pct": {
-   "L": 97.8,
+   "L": 97.7,
    "S": 91.6,
    "D": 0.0
   },
-  "km_red_con_buses": 15660.5,
-  "cadenas": 4680,
-  "puntos_cadena": 20094,
-  "paradas": 519,
-  "operadores": 132
+  "km_red_con_buses": 15657.1,
+  "cadenas": 4672,
+  "puntos_cadena": 20074,
+  "paradas": 518,
+  "operadores": 125
  },
  "sha256_index_html": {
-  "local": "04fb5755634db4d7cb9cbd70a6c080ff92d048ecad0f13866d1013a01513f924",
-  "lf_normalizado": "3ccf26f0e92e6ea544529f82df478f0c99126392f044aeb004d4b114b63f666d"
+  "local": "5d889ef25d31f1d661b477caf2fc32abefab2e4fd973e0de9e0005a1e56bca58",
+  "lf_normalizado": "8a3aef5994b7b2512fb7300dd7d913bd6fc2ccd752314654c6dbee2ee4ca9e23"
  }
 }
