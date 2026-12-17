@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "fecha": "2026-12-17",
+ "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
+ "cambio": "v1: primera publicación: laboral 15–17-12 y sábado 19-12-2026",
+ "controles": {
+  "corte": "2026-12",
+  "buses": {
+   "L": 6342,
+   "S": 5112,
+   "D": 0
+  },
+  "fechas": {
+   "L": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "S": [
+    "2026-12-19"
+   ],
+   "D": []
+  },
+  "tramos_con_buses": 2871,
+  "tramos_trazados": 2388,
+  "pasos_trazados_pct": {
+   "L": 97.8,
+   "S": 91.6,
+   "D": 0.0
+  },
+  "km_red_con_buses": 15660.5,
+  "cadenas": 4680,
+  "puntos_cadena": 20094,
+  "paradas": 519,
+  "operadores": 132
+ },
+ "sha256_index_html": {
+  "local": "ed25aec01df611b579bee8537e54f1c86cc30693aac42e2abd8c309b44e50553",
+  "lf_normalizado": "02eee90470584d262836f0635e8cc0d89a35433d9aed93bec93d0012309b03a3"
+ }
+}
