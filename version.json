@@ -1,8 +1,8 @@
 {
- "version": 8,
+ "version": 9,
  "fecha": "2026-12-17",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v8: Nueva sección «Dónde invertir»: oferta esperada por modelo gravitacional, pares subatendidos y pares sin bus directo",
+ "cambio": "v9: Padre Hurtado se suma al Gran Santiago (35 comunas), decisión de Rodrigo",
  "controles": {
   "corte": "2026-12",
   "buses": {
@@ -35,7 +35,7 @@
   "operadores": 124
  },
  "sha256_index_html": {
-  "local": "798c853043bab30c640cfbb88cce2da4cb39de05e0ea517653a8517eac2eba25",
-  "lf_normalizado": "a58eff307d0a87a3622c1e401dd981ecdc173d12a1f90e577c51f97e023ccc6e"
+  "local": "c3071ab3500868451172be96520f777bda442700784f0e1fbc5ea908983fae18",
+  "lf_normalizado": "85211c46d8eab98c23ea9b8ed8f7425b620b63b5cbc32e28b8734651546ff079"
  }
 }
