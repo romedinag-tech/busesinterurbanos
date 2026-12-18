@@ -1,8 +1,8 @@
 {
- "version": 12,
+ "version": 13,
  "fecha": "2026-12-18",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v12: Cobertura del levantamiento por línea (checklist con fin de semana: 98 de 150 líneas, 84 % de la flota MTT)",
+ "cambio": "v13: Sección Líneas: dónde opera cada línea, clase, largo de recorrido y cuota en sus pares",
  "controles": {
   "corte": "2026-12",
   "buses": {
@@ -71,7 +71,7 @@
   }
  },
  "sha256_index_html": {
-  "local": "557c561737e0bbe523540dc35765a133c3bb4d336510b59cf69e3e608c44e4b4",
-  "lf_normalizado": "6e98f08990360a432e962450006c4780ee1d414f5d93ad1966933bbc3ce647d2"
+  "local": "6fa681c137486476c5a0e733fc59d30b2c3e30f7fd03f55207f9dc835686c008",
+  "lf_normalizado": "4cf68f401b6c332d89d49ee8da0d98f147e02448f5ecf2f57676b8fb2de224f7"
  }
 }
