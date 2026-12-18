@@ -1,8 +1,8 @@
 {
- "version": 11,
- "fecha": "2026-12-17",
+ "version": 12,
+ "fecha": "2026-12-18",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v11: Domingo 20-12-2026 completo (Kupos, FlixBus y las demás redes) y FlixBus del sábado corregido en Valparaíso–Santiago",
+ "cambio": "v12: Cobertura del levantamiento por línea (checklist con fin de semana: 98 de 150 líneas, 84 % de la flota MTT)",
  "controles": {
   "corte": "2026-12",
   "buses": {
@@ -34,10 +34,44 @@
   "cadenas": 4672,
   "puntos_cadena": 20074,
   "paradas": 521,
-  "operadores": 126
+  "operadores": 126,
+  "cobertura": {
+   "lineas": 150,
+   "flota": 3536,
+   "estados": {
+    "levantada": [
+     98,
+     2960
+    ],
+    "parcial": [
+     5,
+     286
+    ],
+    "bloqueada": [
+     2,
+     77
+    ],
+    "no encontrada en lo leído": [
+     28,
+     151
+    ],
+    "sin venta en línea": [
+     13,
+     51
+    ],
+    "horario publicado": [
+     2,
+     7
+    ],
+    "absorbida por otra línea": [
+     2,
+     4
+    ]
+   }
+  }
  },
  "sha256_index_html": {
-  "local": "30df0c8d26102f8a351854fd9f9ad6a704f363185ca75058276cfb5e8e7ee70d",
-  "lf_normalizado": "35cfb7a8df1bf837896a9428d04d31fa049d589df84ee26af7e1a68b48ec4e41"
+  "local": "557c561737e0bbe523540dc35765a133c3bb4d336510b59cf69e3e608c44e4b4",
+  "lf_normalizado": "6e98f08990360a432e962450006c4780ee1d414f5d93ad1966933bbc3ce647d2"
  }
 }
