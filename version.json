@@ -1,13 +1,13 @@
 {
- "version": 13,
- "fecha": "2026-12-18",
+ "version": 14,
+ "fecha": "2026-12-19",
  "sitio": "https://romedinag-tech.github.io/busesinterurbanos/",
- "cambio": "v13: Sección Líneas: dónde opera cada línea, clase, largo de recorrido y cuota en sus pares",
+ "cambio": "v14: chilepasajes del sábado 19-12 en el corte",
  "controles": {
   "corte": "2026-12",
   "buses": {
    "L": 6342,
-   "S": 5113,
+   "S": 5609,
    "D": 5349
   },
   "fechas": {
@@ -23,18 +23,18 @@
     "2026-12-20"
    ]
   },
-  "tramos_con_buses": 3161,
-  "tramos_trazados": 2375,
+  "tramos_con_buses": 3340,
+  "tramos_trazados": 2377,
   "pasos_trazados_pct": {
    "L": 97.7,
-   "S": 93.2,
+   "S": 93.5,
    "D": 91.9
   },
-  "km_red_con_buses": 15657.1,
-  "cadenas": 4672,
-  "puntos_cadena": 20074,
-  "paradas": 521,
-  "operadores": 126,
+  "km_red_con_buses": 15666.5,
+  "cadenas": 4674,
+  "puntos_cadena": 20096,
+  "paradas": 529,
+  "operadores": 127,
   "cobertura": {
    "lineas": 150,
    "flota": 3536,
@@ -71,7 +71,7 @@
   }
  },
  "sha256_index_html": {
-  "local": "6fa681c137486476c5a0e733fc59d30b2c3e30f7fd03f55207f9dc835686c008",
-  "lf_normalizado": "4cf68f401b6c332d89d49ee8da0d98f147e02448f5ecf2f57676b8fb2de224f7"
+  "local": "9b5d576024ddcf0d4a5cd78e66255778b5eccdb87ea1aaf77caeda980125bb63",
+  "lf_normalizado": "88949048fcb9fb6480c9fc1e494bc5636996790141bfdd785e4df5bb44972b42"
  }
 }
